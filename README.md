@@ -62,3 +62,4 @@ Leave the harmonic coloration engaged from day one and learn what the plug does 
 Softube and German Class A are trademarks of their respective owner. This page is an independent look at the plugin and is not affiliated with or endorsed by the vendor.
 
 <!-- m:01ae267f8f -->
+
